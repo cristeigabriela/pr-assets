@@ -1,0 +1,31 @@
+v1.5.0
+First mask: ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+resident 0 changed pixels: 0 max logit change: 1.1444092e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+resident 1 changed pixels: 1 max logit change: 1.335144e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+resident 2 changed pixels: 0 max logit change: 1.1444092e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+SAM encoder resident: True
+PyTorch live MiB: 928.6 before, 928.6 at handoff
+handoff 0 changed pixels: 1 max logit change: 1.7166138e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+handoff 1 changed pixels: 0 max logit change: 1.1444092e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+handoff 2 changed pixels: 0 max logit change: 1.335144e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+manual release 0 changed pixels: 1 max logit change: 1.1444092e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+manual release 1 changed pixels: 0 max logit change: 1.1444092e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+manual release 2 changed pixels: 0 max logit change: 1.5258789e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+reloaded 0 changed pixels: 1 max logit change: 1.335144e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+reloaded 1 changed pixels: 0 max logit change: 1.335144e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+reloaded 2 changed pixels: 1 max logit change: 1.1444092e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+
+PR #139
+First mask: ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+resident 0 changed pixels: 0 max logit change: 1.9073486e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+resident 1 changed pixels: 0 max logit change: 1.7166138e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+resident 2 changed pixels: 0 max logit change: 1.335144e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+seg: released SAM's encoder: birefnet-general needs 16629 MiB, 6000 MiB is free
+SAM encoder resident: False
+PyTorch live MiB: 843.6 before, 32.1 at handoff
+handoff 0 changed pixels: 1 max logit change: 1.7166138e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+handoff 1 changed pixels: 0 max logit change: 1.5258789e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+handoff 2 changed pixels: 1 max logit change: 1.335144e-05 c828ea5eb8b1dee0dd7a037bb6cdcb8123dc7339923c7d9734b474b67af6d612
+reloaded 0 changed pixels: 0 max logit change: 1.5258789e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+reloaded 1 changed pixels: 0 max logit change: 1.1444092e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
+reloaded 2 changed pixels: 0 max logit change: 1.5258789e-05 ee6a7e111daceb53f8badd4b6225a9be40fca9af27c35fa8394b9933725b395c
